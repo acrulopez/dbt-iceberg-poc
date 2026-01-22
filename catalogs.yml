@@ -1,0 +1,9 @@
+catalogs:
+  - name: iceberg_catalog
+    active_write_integration: biglake_conf
+    write_integrations:
+      - name: biglake_conf
+        external_volume: "{{ env_var('GCS_ICEBERG_BUCKET') }}"
+        table_format: iceberg
+        file_format: parquet
+        catalog_type: biglake_metastore

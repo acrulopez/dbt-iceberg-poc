@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+dbt_internal_packages/
+dbt_sa_key.json
+.ruff_cache/
+logs/
+target/
+.user.yml
+.env
